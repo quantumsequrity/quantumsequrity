@@ -5,6 +5,8 @@
 </picture>
 </a>
 
+### Open source for Linux, macOS and Windows
+
 **Find out where classical cryptography is being used in your systems, and what to use instead.**
 
 ```sh
